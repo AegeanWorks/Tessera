@@ -24,5 +24,11 @@
     "index.html"
   ],
   "ui_checked_at": "2026-10-30",
-  "ui_source": "manual"
+  "ui_source": "manual",
+  "archived": true,
+  "archived_at": "2026-11-08",
+  "archive_reason": "Feature-complete at v0.7.19 after 52 improvement cycles ended in a documented dry pass",
+  "archive_repo": "AegeanWorks/Tessera",
+  "archive_description": "[ARCHIVED] A seamless pattern studio: compose geometric tiles in the browser and export crisp SVG.",
+  "archive_origin": "projects/Tessera"
 }
